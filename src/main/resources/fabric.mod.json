@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "blocksnthings",
+	"version": "${version}",
+	"name": "Blocks N Things",
+	"description": "Some random blocks and things",
+	"authors": [
+		"reDoctored"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/blocksnthings/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.redoctored.blocksnthings.BlocksNThings"
+		],
+		"fabric-datagen": [
+			"net.redoctored.blocksnthings.BlocksNThingsDataGenerator"
+		],
+        "client": [
+            "net.redoctored.blocksnthings.BlocksNThingsClient"
+        ]
+	},
+	"mixins": [
+		"blocksnthings.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
